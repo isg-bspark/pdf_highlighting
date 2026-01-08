@@ -1,0 +1,16 @@
+# Data directory (PDFs and ChromaDB storage)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
